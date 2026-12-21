@@ -3,7 +3,7 @@ module github.com/go-cnfg/validator
 go 1.27.5
 
 require (
-	github.com/go-cnfg/cnfg v0.14.2
+	github.com/go-cnfg/cnfg v0.15.0
 	github.com/go-playground/validator/v10 v10.30.6
 )
 
